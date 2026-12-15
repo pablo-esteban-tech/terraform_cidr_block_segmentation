@@ -1,0 +1,40 @@
+########################################
+# TERRAFORM
+########################################
+
+**/.terraform/*
+
+*.tfstate
+*.tfstate.*
+
+*.lock.*
+
+
+# archivos override que suelen usarse para pruebas momentáneas
+override.tf
+override.tf.json
+*override.tf
+*override.tf.json
+
+
+
+########################################
+# VISUAL STUDIO CODE
+########################################
+
+.vscode/*
+!.vscode/tasks.json
+# !.vscode/launch.json
+*.code-workspace
+
+# ignorar toda la historia de archivos
+.history
+.ionide
+
+
+
+########################################
+# GIT MISC
+########################################
+
+commit-message.txt
